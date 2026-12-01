@@ -1,0 +1,53 @@
+    export const ksiazki = [
+        {
+        id: "1",
+        tytul: "tymon",
+        przedmiot: "",
+        klasa: "",
+        cena: "1",
+        stan: "",
+        opis: "mądry uczeń",
+        sprzedane: false,
+        },
+        {
+        id: "2",
+        tytul: "wqw",
+        przedmiot: "",
+        klasa: "",
+        cena: "23",
+        stan: "",
+        opis: "wqwqw",
+        sprzedane: false,
+        },
+        {
+        id: "3",
+        tytul: "",
+        przedmiot: "",
+        klasa: "",
+        cena: "65",
+        stan: "",
+        opis: "",
+        sprzedane: false,
+        },
+        {
+        id: "4",
+        tytul: "",
+        przedmiot: "",
+        klasa: "",
+        cena: "32",
+        stan: "",
+        opis: "",
+        sprzedane: false,
+        },
+        
+        {
+        id: "5",
+        tytul: "",
+        przedmiot: "",
+        klasa: "",
+        cena: "42",
+        stan: "",
+        opis: "",
+        sprzedane: false,
+        }
+    ]
