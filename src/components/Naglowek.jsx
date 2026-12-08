@@ -1,3 +1,5 @@
+import 'bootstrap/dist/css/bootstrap.min.css'
+
 function Naglowek() {
   return (
     <header className="bg-primary text-white text-center py-5 mb-4">
