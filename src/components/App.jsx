@@ -1,30 +1,31 @@
 import { useState } from 'react'
 import '../App.css'
 import { ksiazki } from '../dane'
+import Naglowek from '../components/Naglowek'
 import KartaOgloszen from './KartaOgloszenia'
+import 'bootstrap/dist/css/bootstrap.min.css'
 
 function App() {
   const [count, setCount] = useState(0)
 
-  return (
-    <>
-      <header className='text-center py-4 container'>
-        <h1>Giełda książek</h1>
-        <h2>Tanie ksiazki</h2>
-        <ul>
-          {ksiazki.map(produkt => {
-            return(
-                <li>
-                  <KartaOgloszen tytul={produkt.tytul}  opis={produkt.opis}  />
-                  
-                </li>
-            )
-          })}
-          </ul>
-        {/* <KartaOgloszen dane={tablica}/> */}
-      </header>
-      
-    </>
+ return (
+    <div className="bg-light min-vh-100">
+
+        <Naglowek />
+
+      <main className="container pb-5">
+
+        <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          {ksiazki.map(produkt => (
+            <div className="col" key={produkt.id}>
+              <KartaOgloszen {...produkt} />
+            </div>
+          ))}
+        </div>
+
+      </main>
+
+    </div>
   )
 }
 
